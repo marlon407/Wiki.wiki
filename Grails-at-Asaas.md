@@ -24,7 +24,7 @@ In order to format dates:
 
 In order to format currencies:
 
-`<format:currencyWithMonetarySymbol number="${creditTransferRequest.netValue}"/>`
+`<format:currencyWithMonetarySymbol number="${variableValue}"/>`
 
 ## Print on views
 
@@ -32,7 +32,7 @@ In order to print a variable when inside a .gsp file, you should:
 
 ```
 <%
-    System.out.println financialTransactionPendingList
+    System.out.println "print it"
 %>
 ```
 
